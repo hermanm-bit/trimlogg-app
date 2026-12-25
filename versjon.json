@@ -1,7 +1,7 @@
 {
-  "kode": 3,
-  "navn": "0.3",
-  "nytt": "Prøve av oppdatering inne i appen.",
-  "url": "https://raw.githubusercontent.com/hermanm-bit/trimlogg-app/main/Trimlogg-0.3.apk",
-  "sha256": "ebcf2b1340664a67d98ca3e1915cc7803fe99757b11afbf19be2bbeb57113855"
+  "kode": 4,
+  "navn": "0.4",
+  "nytt": "Rettet feil i start, slutt og kilometer, ryddigere skjerm og lavere strømbruk.",
+  "url": "https://raw.githubusercontent.com/hermanm-bit/trimlogg-app/main/Trimlogg-0.4.apk",
+  "sha256": "4f4a708a75c3c7eaae5454af36f2fd70163df4009ce4058b4eafaa93318c760c"
 }
